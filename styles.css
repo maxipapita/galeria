@@ -1,0 +1,16 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: #cfb6b6;
+    color: gray;
+}
+
+.slider{
+    width: 80%;
+    max-width: 500px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #00ff88;
+}
